@@ -16,23 +16,19 @@ We suggest to set up mailing lists for each chair, with also the general chair(s
 
 Gender parity (and also diversity): It should be addressed at all parts of the organization, and also at all times, including the actual realization of the conference. It is important to encourage the community to reflect on the importance of these matters in order to deepen the awareness that simply reducing it to numbers (e.g. striving to include as many women as men) is worthless if not accompanied by the acknowledgment of the importance of each individual's contribution. It is also important to promote actions that strive to create equal opportunities to all participants by compensating unforeseen biases.
 
-
 ### Accommodation
 
 Many NIME participants are traveling on a budget, so it would be good to come up with suggested accommodation alternatives in the lower price end. This can include anything from university student housing to cheap hotels.
 
 To allow participants to suggest accommodation and/or to contact each other about sharing apartments, etc., it may be useful to set up some kind of e-mail list or web forum (e.g. on Facebook). It is better to leave the NIME.org mailing list for general announcements.
 
-
 ### Copyright and GDPR documents
 
 To be able to record presentations and performances, remember to include consent forms regarding GDPR and copyright.
 
-
 ## During the conference
 
 The most important role of the general chair is to act as a host. You should not plan to do anything in particular, nor be operationally responsible for anything. You will be swamped by all sorts of questions anyways, and should have extra time to just talk to people, talk to journalists, etc.
-
 
 ## After the conference
 
@@ -40,13 +36,13 @@ The most important role of the general chair is to act as a host. You should not
 
 The conference organizer should at the end of the conference prepare an evaluation report for the steering committee. This evaluation report is mainly going to discuss various issues that can be valuable for future organizers. This may include:
 
-* practical matters:
-  * economy
-  * web page
-  * conference management system
+- practical matters:
+  - economy
+  - web page
+  - conference management system
 
-* content:
-  * paper/music selection
-  * conference profile
+- content:
+  - paper/music selection
+  - conference profile
 
 One way to help the drafting of the evaluation report is to open an online NIME Conference Survey on the last day of the Conference to all attendees, in order to collect detailed feedback and information on the conference. The most important thing is to understand what went well, and what can be improved.

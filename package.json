@@ -1,9 +1,12 @@
 {
   "scripts": {
-    "build": "cp README.md site/index.md && markdown-folder-to-html site && rm site/index.md",
-    "preview": "open _site/index.html"
+    "build": "vitepress build .",
+    "preview": "vitepress preview .",
+    "dev": "vitepress dev .",
+    "clean": "rm -r .vitepress/dist/ .vitepress/cache"
   },
   "devDependencies": {
-    "markdown-folder-to-html": "^2.4.0"
+    "vitepress": "^2.0.0-alpha.21",
+    "vitepress-sidebar": "^1.41.0"
   }
 }

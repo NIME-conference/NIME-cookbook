@@ -1,12 +1,6 @@
-# Local Chair Guide <!-- omit in toc -->
+# Local Chair
 
-## General info <!-- omit in toc -->
-
-## On this guide <!-- omit in toc -->
-
-- [Chair responsibilities](#chair-responsibilities)
-- [Tasks](#tasks)
-- [Changelog](#changelog)
+## General info
 
 ## Chair responsibilities
 

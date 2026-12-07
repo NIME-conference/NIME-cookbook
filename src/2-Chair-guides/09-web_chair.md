@@ -1,6 +1,6 @@
-# Web Chair Guide <!-- omit in toc -->
+# Web Chair
 
-## General info <!-- omit in toc -->
+## General info
 
 Main task: Keep the nime.org domain running, and continue to develop the web page.
 
@@ -34,12 +34,6 @@ There have been discussions about developing the community page further, for exa
 
 - Currently hosting costs are owned by the web officer which is annoying but bearable.
 - Ideally there would be a solution to have the community support these costs.
-
-## On this guide <!-- omit in toc -->
-
-- [Chair responsibilities](#chair-responsibilities)
-- [Tasks](#tasks)
-- [Changelog](#changelog)
 
 ## Chair responsibilities
 

@@ -7,8 +7,6 @@ Main role: Responsibility for the music program for the conference. This include
 3. Run the concerts during the conference
 4. Prepare the music proceedings for archival
 
-The Music Chair will work closely with the [Music Archive Officer](../Officers/music_proceedings.md).
-
 ## Before the conference
 
 ### Create call for participation
@@ -54,9 +52,11 @@ In order for these to be archived and made available on Zenodo and nime.org, fil
 
 - a folder with PDFs named using the following naming convention: nimeYYYY_music###.pdf, where YYYY are the four digits of the year and ### the number of the extended abstract (e.g. nime2019_music123.pdf);
 - a bibtex file with pointers to the PDF file in the nime.org URL in the bibtex URL field, e.g. :
+
 ```
 URL ={http://www.nime.org/proceedings/2019/nime2019_music123.pdf}
 ```
+
 Starting from 2020, music proceedings are part of the artistic proceedings, which also include extended abstracts describing the accepted installations.
 
 ### Prepare music documentation

@@ -1,8 +1,8 @@
-# Workshop Chair Guide <!-- omit in toc -->
+# Workshop Chair
 
 Workshop chairs curate the workshop programme for conference attendees. The programme should ideally incorporate a selected variety of workshop themes and approaches, relevant to the NIME conference attendees.
 
-## General info <!-- omit in toc -->
+## General info
 
 - These notes are based on the experience of workshop chairs in previous editions; new chairs might choose to run the track differently, this is fine as long as the selection criteria and spirit of the track (a curated variety of workshops relevant for the NIME community) are respected. Substantial changes to the track ethos should be discussed with the general chairs and the NIME Board.
 - Workshops typically take place over one or two days before the main conference programme, on the "Workshop day(s)".
@@ -10,19 +10,6 @@ Workshop chairs curate the workshop programme for conference attendees. The prog
 - Workshop submission documents are not included in the published proceedings; however, workshop information (such as workshop description, authors, and sometimes also the proposal document) is included on the conference website, which is archived and permanently preserved on [nime.org](https://www.nime.org).
 - Workshops typically take place over one or two days before the main conference programme, on the "Workshop day(s)". There is some flexibility as to how the workshop selection might proceed, as will be discussed below.
 - If the workshop chairs have any questions or concerns, the point of contact are the general chairs; the local chairs are the point of contact for matters related to the venue.
-
-## On this guide <!-- omit in toc -->
-
-- [Chair responsibilities](#chair-responsibilities)
-- [Workshop selection guidelines](#workshop-selection-guidelines)
-  - [Selection criteria](#selection-criteria)
-    - [Workshops proposing to run a research study](#workshops-proposing-to-run-a-research-study)
-  - [Review process](#review-process)
-- [Formats and conference registration policy](#formats-and-conference-registration-policy)
-- [Workshop participant signup formats](#workshop-participant-signup-formats)
-- [Example deadline calendar](#example-deadline-calendar)
-- [Tasks (detailed)](#tasks-detailed)
-- [Changelog](#changelog)
 
 ## Chair responsibilities
 
@@ -141,7 +128,7 @@ _[Submission deadline (usually late January)]_
         - Chase missing reviews, find last-minute reviewers for missing reviews.
         - Chairs discuss and select based on the [criteria](#selection-criteria).
   - **Final decision considering scheduling constraints**: before confirming the review decisions, chairs should prepare a potential schedule, ensuring that they can coordinate the number of potential accepted workshops. The schedule should be done not only in accordance to the space and tech requirements available in the venue but also considering the workshop themes, i.e., ideally potentially popular workshops which would cater the same audience do not overlap. In NIME 2026 we found it easier to consider workshops either half-day (up to 4h) or full day (6-8h), and then schedule them in two slots (start set up 8am, 9am-1pm AM slot, 1-2 lunch, 2pm-6pm PM slot); full-day workshops take both the AM and PM slot. If there are many 2h proposals, chairs could consider shorter slots. Something to consider here is that ideally participants don't jump between workshops, as that could be considered disruptive by organisers. Perhaps a strategy here is to ask workshop organisers in advance whether they welcome drop-ins or not.
-- **Prepare Camera-ready form**: The camera-ready form is a structured form so that authors confirm their tech requirements, max. number of participants, whether sign ups will be self-managed, etc. Although authors will have submitted a pdf, the form can be then exported as a spreadsheet which facilitates the work of the chairs. See the [form templates](https://nime-conference.github.io/NIME-cookbook/3-Resources-for-chairs/Workshop-track/cmt-forms-templates.html). 
+- **Prepare Camera-ready form**: The camera-ready form is a structured form so that authors confirm their tech requirements, max. number of participants, whether sign ups will be self-managed, etc. Although authors will have submitted a pdf, the form can be then exported as a spreadsheet which facilitates the work of the chairs. See the [form templates](https://nime-conference.github.io/NIME-cookbook/3-Resources-for-chairs/Workshop-track/cmt-forms-templates.html).
 
 _[Author notification deadline (usually early April)]_
 

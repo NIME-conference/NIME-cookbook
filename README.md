@@ -16,8 +16,13 @@ npm install -D
 To build the page and preview the site with your local changes:
 
 ```bash
+npm run dev
+```
+
+This site is built and published with GitHub actions. Once you are happy with your changes, run 
+
+```bash
 npm run build
 npm run preview
 ```
-
-This site is built and published with GitHub actions. Once you are happy with your changes, push them to your fork of this repo and open a pull request to the `main` branch of [https://github.com/NIME-conference/NIME-cookbook](https://github.com/NIME-conference/NIME-cookbook).
+to make sure the site compiles and looks as intended (you can open an issue if you're having trouble with this). Once the site compiles, push your changes to your fork of this repo and open a pull request to the `main` branch of [https://github.com/NIME-conference/NIME-cookbook](https://github.com/NIME-conference/NIME-cookbook).
