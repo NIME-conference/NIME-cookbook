@@ -1,8 +1,10 @@
-# Web chairs
+# Web Chair Guide <!-- omit in toc -->
+
+## General info <!-- omit in toc -->
 
 Main task: Keep the nime.org domain running, and continue to develop the web page.
 
-## Content on nime.org
+### Content on nime.org
 
 The web page currently has these functions:
 
@@ -16,19 +18,41 @@ There have been discussions about developing the community page further, for exa
 - A news/blog section
 - A directory of active NIME'rs and institutions
 
-## Web platform
+### Web platform
 
 - Jekyll website with development on Github
 - Deployed via GitHub action to a shared hosting provider.
 - Static web content will all be composed in markdown
 - Proceedings files are pulled in YAML format from the NIME Bibliography repository and processed by Jekyll into appropriate listings.
 
-#### Website archive
+### Website archive
 
 - Archived NIME websites are retrieved by the web officer / proceedings chair and archived on our shared hosting provider.
 - Ideally a backup of each website is stored on github.
 
-#### Costs of Hosting
+### Costs of Hosting
 
 - Currently hosting costs are owned by the web officer which is annoying but bearable.
 - Ideally there would be a solution to have the community support these costs.
+
+## On this guide <!-- omit in toc -->
+
+- [Chair responsibilities](#chair-responsibilities)
+- [Tasks](#tasks)
+- [Changelog](#changelog)
+
+## Chair responsibilities
+
+- This chair is responsible for ...
+- **After the conference ends, contributing to this guide!**
+
+## Tasks
+
+- Before the paper submission deadline, ...
+- Before the camera ready deadline ...
+- Two weeks before the conference starts ...
+- etc
+
+## Changelog
+
+_Contribute and list your changes here ..._
