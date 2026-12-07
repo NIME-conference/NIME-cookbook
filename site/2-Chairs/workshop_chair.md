@@ -1,8 +1,8 @@
-# Workshop Chair Guide
+# Workshop Chair Guide <!-- omit in toc -->
 
 Workshop chairs curate the workshop programme for conference attendees. The programme should ideally incorporate a selected variety of workshop themes and approaches, relevant to the NIME conference attendees.
 
-## General info
+## General info <!-- omit in toc -->
 
 - These notes are based on the experience of workshop chairs in previous editions; new chairs might choose to run the track differently, this is fine as long as the selection criteria and spirit of the track (a curated variety of workshops relevant for the NIME community) are respected. Substantial changes to the track ethos should be discussed with the general chairs and the NIME Board.
 - Workshops typically take place over one or two days before the main conference programme, on the "Workshop day(s)".
@@ -11,21 +11,18 @@ Workshop chairs curate the workshop programme for conference attendees. The prog
 - Workshops typically take place over one or two days before the main conference programme, on the "Workshop day(s)". There is some flexibility as to how the workshop selection might proceed, as will be discussed below.
 - If the workshop chairs have any questions or concerns, the point of contact are the general chairs; the local chairs are the point of contact for matters related to the venue.
 
-## On this guide
+## On this guide <!-- omit in toc -->
 
-- [Workshop Chair Guide](#workshop-chair-guide)
-  - [General info](#general-info)
-  - [On this guide](#on-this-guide)
-  - [Chair responsibilities](#chair-responsibilities)
-  - [Workshop selection guidelines](#workshop-selection-guidelines)
-    - [Selection criteria](#selection-criteria)
-      - [Workshops proposing to run a research study](#workshops-proposing-to-run-a-research-study)
-    - [Review process](#review-process)
-  - [Formats and conference registration policy](#formats-and-conference-registration-policy)
-  - [Workshop participant signup formats](#workshop-participant-signup-formats)
-  - [Example deadline calendar](#example-deadline-calendar)
-  - [Tasks (detailed)](#tasks-detailed)
-  - [Changelog](#changelog)
+- [Chair responsibilities](#chair-responsibilities)
+- [Workshop selection guidelines](#workshop-selection-guidelines)
+  - [Selection criteria](#selection-criteria)
+    - [Workshops proposing to run a research study](#workshops-proposing-to-run-a-research-study)
+  - [Review process](#review-process)
+- [Formats and conference registration policy](#formats-and-conference-registration-policy)
+- [Workshop participant signup formats](#workshop-participant-signup-formats)
+- [Example deadline calendar](#example-deadline-calendar)
+- [Tasks (detailed)](#tasks-detailed)
+- [Changelog](#changelog)
 
 ## Chair responsibilities
 
