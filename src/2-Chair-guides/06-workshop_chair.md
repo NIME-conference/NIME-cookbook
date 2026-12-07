@@ -16,7 +16,6 @@ Workshop chairs curate the workshop programme for conference attendees. The prog
 The responsibilities of the workshop chairs include: _(see [Tasks (detailed)](#tasks-detailed) for more specific guidelines)_
 
 - **Directing the workshop selection process**, ensuring that the workshops comply with the selection criteria (listed below) programme is balanced and relevant to the conference attendees. This can include a peer-review process, as will be explained below.
-- **Ensuring the workload is split evenly between the workshop chairs**. If one of the chairs finds themselves unable to perform their share of the task, they should communicate with their co-chair and the general chairs. Co-chairs should not be expected to take on the majority of the workload; chairs with difficulties to perform their tasks should either step down or ask the general chairs to invite an additional workshop chair to support the track coordination.
 - **Coordinate the logistics of the selected workshops**: prepare a schedule and room allocation, ensure agreed technical requirements are met, coordinate workshop sign-ups, coordinate volunteers to assist workshop organisers
 - **Liaising** with the workshop organisers, participants, local chairs, accessibility chairs, general chairs.
 - On the workshop day(s), **assisting workshop organisers and participants on-site**, ensuring workshops are run safely and that spaces are tidied up after use.
@@ -89,15 +88,15 @@ If there is catering scheduled, workshop chairs should do a headcount estimate a
 
 This was for NIME 2026 (with peer-review):
 
-Send out reviewer invitations – Feb 16th
-Proposal submission deadline – March 5th
-Send out proposals for review – March 5th
-Reviews due – March 27th
-Reviews released – April 3rd _(this was tight as there were reviewers who didn't complete reviews)_
-Camera ready – April 30th
-Chair-managed sign up form released – May 20th
-Self-managed sign ups shared with chairs; chair-managed sign-up form closes; participant list shared with workshop organisers – June 20th
-Workshop day – June 23rd
+- Send out reviewer invitations – Feb 16th
+- Proposal submission deadline – March 5th
+- Send out proposals for review – March 5th
+- Reviews due – March 27th
+- Reviews released – April 3rd _(this was tight as there were reviewers who didn't complete reviews)_
+- Camera ready – April 30th
+- Chair-managed sign up form released – May 20th
+- Self-managed sign ups shared with chairs; chair-managed sign-up form closes; participant list shared with workshop organisers – June 20th
+- Workshop day – June 23rd
 
 ## Tasks (detailed)
 
