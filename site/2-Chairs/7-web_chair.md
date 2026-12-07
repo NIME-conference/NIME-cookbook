@@ -1,4 +1,4 @@
-# Web page officer
+# Web chairs
 
 Main task: Keep the nime.org domain running, and continue to develop the web page.
 
