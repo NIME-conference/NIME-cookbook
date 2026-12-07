@@ -80,7 +80,14 @@ There are two **workshop sign-up modalities**, authors will be asked to choose t
 - **Self-managed sign-ups**: Authors manage the sign-ups to their workshop. This might be because they want to select participants through a call for participation or an expression of interest. In such case, chairs will need to set a deadline for authors to return the participant list (e.g. a week before the workshop day(s)). Workshop organisers should be encouraged to share accessibility requirements as soon as possible (i.e., as soon as a person requesting adjustments signs up) so that adjustments can be arranged with the accessibility chairs.
 - **Chair-managed sign-ups**: Chairs manage the sign ups through e.g. a Google Form. It is useful to share a table with organisers where they can see the live number of participants. The form submissions should be checked regularly by the chairs so that accessibility requirements can be relayed promptly to the accessibility chairs.
 
-Both sign up modalities should close sign ups a few days before the workshop day(s), ideally a week earlier. Ideally, thee lists are checked against the registration list so that participants who have signed up to attend a workshop in person but haven't registered to the conference can be nudged.
+Both sign up modalities should close sign ups a few days before the workshop day(s), ideally a week earlier. Ideally, thee lists are checked against the registration list so that participants who have signed up to attend a workshop in person but haven't registered to the conference can be nudged. 
+
+Managing the sign-ups to each workshop is one of the most complex things in chairing. After the NIME2026 experience, a  to improve this mechanism  is:  
+   * Participant registers in conference with their email, and in the conference form, the participant is very explicitly asked to provide an email they actually use (i.e. not the uni's finance email -- some people do this!). 
+   * A month/three weeks or so before the workshop day:
+       * Registered participant receives an email with some sort of login to a super simple platform where they can sign-up to workshops. 
+       * Workshop authors self-managing their own sign-ups will have put out an open call as soon as they received the accept, so now they know who are their prospective participants. These workshop authors send a special code to their prospective participants. Prospective participants can now sign-up to these "protected" workshops using this code. They can only access the sign-up platform if they have registered to the conference. 
+       * A parallel login-less platform is enabled for online-only sign-ups for hybrid workshops.
 
 If there is catering scheduled, workshop chairs should do a headcount estimate and share it with the general chairs a couple of days in advance of the workshop day(s). To estimate this headcount, chairs should consider the number of in person sign ups, as well as the number of full conference attendees. Often, many individuals with full conference registration will show up on the workshop day(s) without having registered for the conference first.
 
