@@ -1,4 +1,6 @@
-# CMT Form templates (examples from NIME [YYYY])
+# CMT Form templates
+
+_Examples from NIME 2026_
 
 Usually the CMT is "cloned" from year to year so these forms should already be populated for you. You can edit them in the "Settings" panel (see top left). Then in the left menu select "Forms".
 
