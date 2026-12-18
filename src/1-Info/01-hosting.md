@@ -1,6 +1,6 @@
-# General information about hosting NIME
+# Hosting NIME
 
-This is a brief overview of the basics of hosting a NIME conference.
+This is a brief overview of the basics of hosting a NIME conference. To submit a bid head to [https://nime.org/hosting/](https://nime.org/hosting/).
 
 ## Practicalities
 
@@ -52,7 +52,7 @@ There should be assigned on chair for each category, who is responsible for orga
 
 In addition to the peer reviewed conference program, the Host Organization is encouraged to include invited speakers, performers, exhibitors, etc. in the program if possible.
 
-It is particuarly relevant to use the opportunity to invite people that would not otherwise come to NIME, such as to broaden the perspectives of the community. This also includes incorporating aspects of local culture, history and traditions (as they pertain to
+It is particularly relevant to use the opportunity to invite people that would not otherwise come to NIME, such as to broaden the perspectives of the community. This also includes incorporating aspects of local culture, history and traditions (as they pertain to
 music, arts and technology) to make every Conference a unique and rewarding socio-cultural experience.
 
 ## General Schedule
@@ -124,8 +124,51 @@ The conference fees should not change dramatically from one year to another but 
 
 There have been a banquet at several NIMEs, but not all. If you decide to hold a banquet, please consider the cost. It is unfortunate if many participants are not able to participate due to a high price tag.
 
+
+## Timeline 
+
+This is coarse overview of the timeline of the organization of the annual NIME conferences: 
+
+* May: Apply for hosting
+* June: Decision on hosting (NIME steering committee)
+* August: Formal acceptance of hosting (applicant)
+* August: Book venues and apply for funding
+* January: Get team in place, start making web page
+* May/June: Participate at conference with host team
+* May/June: Announcement of conference
+* September: Call for participation
+* December: Recruit reviewers
+* January: General submission deadlines
+* February/March: Review and Meta-review process
+* April: Decision of acceptance
+* April: Camera-ready papers
+* Just prior to conference: Upload proceedings
+* May/June: Organize conference
+* July/August: Finalize media documentation
+* September: Archive website on nime.org
+* December: Transfer of knowledge to new hosts
+
+### Example: Complete Submission and Review Timeline from NIME 2026
+
+- 4 December 2025: Submission CMT Site opens
+- 5 February 2026: Papers - Titles, abstracts and author lists due
+- 12 February 2026: Papers - Final submissions due
+- 18 February 2026: Paper and Music - Reviewer Assignments Complete
+- 9 March 2026: Paper and Music - Reviews Due, discussion phase opens
+- 13 March 2026: End of Review Discussion Phase
+- 20 March, 2026: Final Meta-Reviews are Due
+- 26 March 2026: Draft Acceptance Decisions due for review by Committee
+- 3 April 2026: Acceptance decisions and reviews released
+- 30 April 2026: Camera ready and presenter registration deadline
+- 23 June 2026: NIME Workshops
+- 23 June 2026: NIME Paper and Music Proceedings published on NIME.org
+- 24-26 June 2026: NIME Conference
+- Future: archive media and website, update cookbook
+
+
 ## Changelog
 
 _Contribute and list your changes here ..._
-- (2026-10) v0.1 Update by @@cpmpercussion
+- (2026-12) v0.2 @pelinski added Timeline page content
+- (2026-10) v0.1 Update by @cpmpercussion
 - (2019-06) v0.0 Original version by @alexarje

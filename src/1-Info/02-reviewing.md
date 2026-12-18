@@ -1,6 +1,6 @@
-# NIME Reviewing and Selecting Submissions
+# Reviewing and Selecting Submissions
 
-(proposed) guidelines for reviewing and accepting at NIME.
+(proposed) guidelines for reviewing and accepting at NIME. The guide on how to review submissions can be found [here](https://github.com/NIME-conference/NIME-reviewing-guide).
 
 ## Peer-review, presentation, and the proceedings
 

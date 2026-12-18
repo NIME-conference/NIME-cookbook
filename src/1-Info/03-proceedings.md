@@ -1,4 +1,4 @@
-# Procedure for Publishing the NIME Proceedings
+# Proceedings
 
 The NIME website supports three types of proceedings: **papers**, **music** and **installations**, corresponding to the three review tracks that have traditionally taken place at NIME.
 

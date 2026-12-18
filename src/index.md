@@ -3,14 +3,12 @@
 This online book is a semi-public working document for the organization of the [NIME conference](http://www.nime.org) series. It contains guides on how to run the conference, the various tracks and officer roles. The source code can be found and edited in this GitHub Repository: <https://github.com/NIME-conference/NIME-cookbook/>
 
 
-## Content status
-::: warning STATUS
+::: warning CONTENT STATUS
 We're currently working on a major content update for the NIME cookbook. Check the status below (updated 2026-12):
 
 | Info page        |      Last update      |  Status |
 | ------------- | :-----------: | ----: |
 | Hosting      | 2026-10 | Needs update |
-| Timeline |   2026-10    |    OK |
 | Reviewing |   2026-06    |    Needs update |
 | Proceedings    |   2023-05    |   OK |
 | Townhall meeting |   2019-06    |    Needs update |
