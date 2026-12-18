@@ -10,7 +10,7 @@ We're currently working on a major content update for the NIME cookbook. Check t
 | ------------- | :-----------: | ----: |
 | Hosting      | 2026-10 | Needs update |
 | Reviewing |   2026-06    |    Needs update |
-| Proceedings    |   2023-05    |   OK |
+| Proceedings    |   2023-05    |   Needs update |
 | Townhall meeting |   2019-06    |    Needs update |
 
 
