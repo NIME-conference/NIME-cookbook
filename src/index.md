@@ -18,7 +18,7 @@ We're currently working on a major content update for the NIME cookbook. Check t
 | ------------- | :-----------: | ----: |
 | GC      | 2020-10 | Needs update |
 | Paper Chair    |   2025-10    |   OK |
-| Music Chair |   2020-10    |    Needs update |
+| Music Chair |   2026-12    |    OK |
 | Installation Chair |   2020-10    |    Needs update |
 | Demo Chair |   2020-10    |    Needs update |
 | alt.nime Chair |       |    TO DO |
