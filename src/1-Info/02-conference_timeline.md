@@ -37,3 +37,9 @@ This is coarse overview of the timeline of the organization of the annual NIME c
 - 23 June 2026: NIME Paper and Music Proceedings published on NIME.org
 - 24-26 June 2026: NIME Conference
 - Future: archive media and website
+
+## Changelog
+
+_Contribute and list your changes here ..._
+- (2026-10) v0.1 Update by @@cpmpercussion
+- (2019-06) v0.0 Original version by @alexarje

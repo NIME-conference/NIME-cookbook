@@ -26,3 +26,9 @@ There has not been an official non-paper demo track at NIME, although several co
 ## During the conference
 
 ## After the conference
+
+## Changelog
+
+_Contribute and list your changes here ..._
+- (2020-10) v0.1 Update by @alexarje
+- (2019-06) v0.0 Original version by @alexarje

@@ -419,4 +419,8 @@ The NIME paper proceedings officer will help with the above, and will also do th
 
 ## Changelog
 
-- (2025-10): latest update by Doga Cavdir, Yichen Wang and Florent Berthaut.
+_Contribute and list your changes here ..._
+- (2025-10) v1.0 Major update by Doga Cavdir, Yichen Wang and Florent Berthaut.
+- (2024-10) v0.2 Minor update by @cpmpercussion
+- (2021-10) v0.1 Minor update by @Daniel-Chin
+- (2020-10) v0.0 Original version by @alexarje, adding comments from NIME 2019

@@ -24,9 +24,9 @@ Similarly, if a track is not planned to be included in the proceedings for whate
 
 By convention, NIME papers are reviewed by 2--3 international experts and a meta-reviewer summarises the reviews, prompts the reviewers for more information in a discussion phase and provides and overall recommendation to the program chairs.
 
-As a point of fairness to participants, all submissions to reviewed track must receive a minimum of 2 reviews _not including a meta-review_. 
+As a point of fairness to participants, all submissions to reviewed track must receive a minimum of 2 reviews _not including a meta-review_.
 
-The role of a meta-reviewer should be to summarise and adjudicate reviews providing a recommendation derived from the reviewer's scores. 
+The role of a meta-reviewer should be to summarise and adjudicate reviews providing a recommendation derived from the reviewer's scores.
 Where reviews are split (often) the meta-reviewer should engage the reviewers in discussion so that more information can be provided to justify scores.
 If the meta-reviewer feels the reviews are inappropriate they should consult with paper chairs to obtain further independent reviews.
 
@@ -34,7 +34,7 @@ All reviews and meta-reviews must be recorded within the conference management s
 
 ## Acceptance decisions, revisions, and camera ready papers
 
-The organising committee (paper and program chairs) make acceptance decisions based on reviews and meta-reviews. 
+The organising committee (paper and program chairs) make acceptance decisions based on reviews and meta-reviews.
 
 Where reviews are split, the arguments and process of the meta-reviewer should be carefully considered to assist in decision making.
 
@@ -47,3 +47,10 @@ Camera-ready submissions should be collected from all accepted submissions.
 The organisers should make sure that all camera-ready papers are collected well in advance of the conference.
 The organisers should check that all camera-ready submissions use the correct format and match the submission data.
 It is recommended that presentation in the conference is conditional on receipt of a camera ready file (e.g., do not accept authors at the conference until a camera ready file is obtained).
+
+## Changelog
+
+_Contribute and list your changes here ..._
+
+- (2026-06) v0.1 Update by @cpmpercussion
+- (2024-01) v0.0 Original version by @cpmpercussion

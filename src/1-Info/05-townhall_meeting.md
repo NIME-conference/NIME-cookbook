@@ -48,3 +48,9 @@ Awards have always been a difficult question at NIME. On one side, the Board wan
 The Board does not have a policy on awards for papers, posters, etc, and let the local chairs decide on if and how they want to create awards.
 
 The only award that the NIME Board actively promotes, is the [Pamela Z Award for Innovation](https://nime.gitbook.io/conference-cookbok/officers/winime#pamela-z-award-for-innovation).
+
+## Changelog
+
+_Contribute and list your changes here ..._
+
+- (2019-06) v0.0 Original version by @cpmpercussion

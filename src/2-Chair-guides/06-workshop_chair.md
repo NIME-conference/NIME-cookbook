@@ -190,6 +190,6 @@ _[After the conference]_
 
 _Contribute and list your changes here ..._
 
-- v0.0 Original version by @ewph
-- v0.1 Update by @alexarje
 - v1.0 Major update by @pelinski adding chair responsibilities, workshop selection guidelines, format and conference registration policy, detailed list of tasks, email and CMT form templates.
+- v0.1 Update by @alexarje
+- v0.0 Original version by @ewph

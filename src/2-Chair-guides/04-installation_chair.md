@@ -71,3 +71,12 @@ In order for these to be archived and made openly available on Zenodo and nime.o
 ```
 URL ={http://www.nime.org/proceedings/2019/nime2019_installation123.pdf}
 ```
+
+## Changelog
+
+_Contribute and list your changes here ..._
+- (2020-10) v0.4 Update by @alexarje
+- (2020-10) v0.3 Update by @NiccoloGranieri
+- (2019-12) v0.2 Update by @sensestage
+- (2019-08) v0.1 Update by @federicoVisi
+- (2019-06) v0.0 Original version by @alexarje

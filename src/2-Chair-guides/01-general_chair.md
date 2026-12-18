@@ -46,3 +46,10 @@ The conference organizer should at the end of the conference prepare an evaluati
   - conference profile
 
 One way to help the drafting of the evaluation report is to open an online NIME Conference Survey on the last day of the Conference to all attendees, in order to collect detailed feedback and information on the conference. The most important thing is to understand what went well, and what can be improved.
+
+## Changelog
+
+_Contribute and list your changes here ..._
+
+- (2020-10) v0.1 Update by @elmiquito
+- (2019-07) v0.0 Original version by @alexarje, adding comments from NIME 2019

@@ -62,3 +62,11 @@ Starting from 2020, music proceedings are part of the artistic proceedings, whic
 ### Prepare music documentation
 
 The media recorded during the conference needs to be edited and made available.
+
+## Changelog
+
+_Contribute and list your changes here ..._
+- (2024-10) v0.2 Update by @cpmpercussion
+- (2020-10) v0.0 Update by @alexarje
+- (2019-08) v0.1 Update by @federicoVisi
+- (2019-06) v0.0 Original version by @alexarje

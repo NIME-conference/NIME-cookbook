@@ -3,6 +3,36 @@
 This online book is a semi-public working document for the organization of the [NIME conference](http://www.nime.org) series. It contains guides on how to run the conference, the various tracks and officer roles. The source code can be found and edited in this GitHub Repository: <https://github.com/NIME-conference/NIME-cookbook/>
 
 
+## Content status
+::: warning STATUS
+We're currently working on a major content update for the NIME cookbook. Check the status below (updated 2026-12):
+
+| Info page        |      Last update      |  Status |
+| ------------- | :-----------: | ----: |
+| Hosting      | 2026-10 | Needs update |
+| Timeline |   2026-10    |    OK |
+| Reviewing |   2026-06    |    Needs update |
+| Proceedings    |   2023-05    |   OK |
+| Townhall meeting |   2019-06    |    Needs update |
+
+
+| Chair guide        |      Last update      |  Status |
+| ------------- | :-----------: | ----: |
+| GC      | 2020-10 | Needs update |
+| Paper Chair    |   2025-10    |   OK |
+| Music Chair |   2020-10    |    Needs update |
+| Installation Chair |   2020-10    |    Needs update |
+| Demo Chair |   2020-10    |    Needs update |
+| alt.nime Chair |       |    TO DO |
+| Workshop Chair |   2026-11    |    OK |
+| SC Chair |      |    TO DO |
+| Accessibility Chair |      |    TO DO |
+| Web Chair |      |    TO DO |
+| Hybrid Chair |      |    TO DO |
+| Local Chair |      |    TO DO |
+
+:::
+
 
 ## What makes a good NIME Conference Cookbook?
 

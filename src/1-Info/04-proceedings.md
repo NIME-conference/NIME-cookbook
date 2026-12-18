@@ -16,7 +16,7 @@ Publishing the yearly proceedings involves:
 
 ## NIME Proceedings BibTeX Files
 
-The canonical format for a NIME *paper* proceedings bibtex entry is:
+The canonical format for a NIME _paper_ proceedings bibtex entry is:
 
 ```
 @inproceedings{article_id,
@@ -64,4 +64,9 @@ It is useful to have both article numbers and page numbers for NIME submissions 
 
 We consider the bibtex files to be living documents that are updated as and when errors are found. Nevertheless please consider some way to error-check proceedings submissions (e.g., transform the BibTeX to a big HTML document with Pandoc somehow and visually check for encoding errors).
 
+## Changelog
 
+_Contribute and list your changes here ..._
+
+- (2023-05) v0.1 Update by @cpmpercussion
+- (2019-06) v0.0 Original version by @alexarje

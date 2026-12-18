@@ -123,3 +123,9 @@ The conference fees should not change dramatically from one year to another but 
 ### Banquet
 
 There have been a banquet at several NIMEs, but not all. If you decide to hold a banquet, please consider the cost. It is unfortunate if many participants are not able to participate due to a high price tag.
+
+## Changelog
+
+_Contribute and list your changes here ..._
+- (2026-10) v0.1 Update by @@cpmpercussion
+- (2019-06) v0.0 Original version by @alexarje
