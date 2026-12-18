@@ -11,6 +11,7 @@ const vitePressOptions = defineConfig({
     search: { provider: "local" },
   },
   lang: "en-US",
+  head: [["link", { rel: "icon", href: "/NIME-cookbook/favicon.ico" }]],
 });
 
 const vitePressSidebarOptions = {
